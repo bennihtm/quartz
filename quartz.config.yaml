@@ -11,12 +11,11 @@ configuration:
     - templates
     - .obsidian
   theme:
-    fontOrigin: local
-    cdnCaching: false
     typography:
       header: Inter
       body: Inter
       code: Jetbrains Mono
+      fontOrigin: selfHosted
     colors:
       lightMode:
         light: "#faf8f8"
